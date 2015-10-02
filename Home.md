@@ -1,4 +1,4 @@
-VIM 快捷鍵設定
+VIM personalised cheat sheet
 
 ```
 Type     \2                     to show tabs and spaces
