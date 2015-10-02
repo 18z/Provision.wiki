@@ -34,4 +34,8 @@ Type     \nsc                   to turn off checking
 Type     \jp                    to preview formatted json
 Type     \jw                    to write formatted json
 Type     gq ap                  to reformat paragraphs
+
+Type     qa                     to start recording a macro named “a”
+Type     q                      to stop recording
+Type     @a                     to play back the macro
 ```
