@@ -9,3 +9,5 @@
 4. http://learnvimscriptthehardway.stevelosh.com/
 
 5. https://github.com/vgod/vimrc
+
+6. http://yannesposito.com/Scratch/en/blog/Vim-as-IDE/
